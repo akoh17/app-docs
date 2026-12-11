@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ripwalk — Walk to rip packs.</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 760px; margin: 0 auto; padding: 40px 20px; color: #111; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #eee; background: #0f1a14; } }
+  header { text-align: center; margin-bottom: 40px; }
+  h1 { font-size: 34px; margin: 12px 0 6px; }
+  .tag { color: #1F8F5F; font-size: 20px; font-weight: 600; }
+  .muted { color: #777; }
+  h2 { font-size: 22px; margin-top: 36px; }
+  h3 { font-size: 18px; margin: 24px 0 4px; }
+  a { color: #0877E8; } @media (prefers-color-scheme: dark) { a { color: #3FCB8C; } .tag { color: #3FCB8C; } }
+  ul { padding-left: 22px; } li { margin: 8px 0; }
+  .badge { display:inline-block; background: rgba(31,143,95,.15); color:#146B46; border-radius: 20px; padding: 4px 12px; font-size: 14px; font-weight:600; }
+  @media (prefers-color-scheme: dark) { .badge { color: #3FCB8C; } }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 16px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(128,128,128,.25); }
+  footer { margin-top: 48px; border-top: 1px solid rgba(128,128,128,.25); padding-top: 20px; font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="badge">No account · Nothing leaves your iPhone</div>
+  <h1>Ripwalk</h1>
+  <p class="tag">Walk to rip packs.</p>
+</header>
+
+<p>Every 2,000 steps you walk earns a sealed card pack. Rip it open, flip three cards, and fill a
+album of real things you could find on a walk: leaves, stones, butterflies, mushrooms, flowers
+and the sky. Packs cannot be bought. You can only walk for them.</p>
+
+<h2>How it works</h2>
+<ul>
+  <li><strong>2,000 steps = 1 pack</strong>, all the way up to 100,000 steps in a day. Steps come from Apple Health, so iPhone and Apple Watch steps both count.</li>
+  <li><strong>Packs get better as you walk.</strong> The first two packs of the day are standard. The third and fourth (6,000 and 8,000 steps) are silver, with a better chance of a Rare. The fifth (10,000 steps) is gold: the last card is Rare or better. Past 10,000 steps every 2,000 more earns another silver pack, with a platinum pack at 20,000 steps and at every 10,000 after that.</li>
+  <li><strong>The weekly diamond pack.</strong> Walk 100,000 steps in a week (Monday to Sunday) and you earn one diamond pack: every card in it is a holo, and the last is Rare or better.</li>
+  <li><strong>The prism pack</strong> is the rarest: its last card is Epic or Legendary. You get one for walking the whole monthly trail and one on every 28th day of a walk streak. A pack's kind always comes from walking; it is never drawn by chance and never sold.</li>
+  <li><strong>Three cards a pack.</strong> Swipe across the pack to rip it (or tap "Rip it"), then tap or swipe each card to flip it, and swipe it away for the next. Tap a card on the summary to see it large.</li>
+  <li><strong>Packs keep for 7 days.</strong> If you skip a few days, your packs are waiting when you come back.</li>
+  <li><strong>Holo cards</strong> shimmer when you tilt your phone. Any card can turn up as a holo.</li>
+  <li><strong>The weekly chase</strong> is one epic or legendary card that is three times as likely that week. It is the same card for everyone.</li>
+  <li><strong>Duplicates count.</strong> Every 10 duplicates turn into a card you are missing (up to Rare). Once you have all of those, duplicates save up for the rest of the album: 100 for an Epic, then 200 for a Legendary. When the album is finished, every 10 turn one of your cards holo. No chance is involved.</li>
+  <li><strong>Levels.</strong> Each album is a level. Your packs draw from one album until you own every card in it; then the level is complete and the next album opens. A level is reached by collecting only. It is never sold.</li>
+  <li><strong>Walk streak.</strong> A day counts at 2,000 steps. One missed day rests your streak; two in a row restart it. Every seventh day adds a gold pack, and every 28th a prism pack.</li>
+</ul>
+
+<h2>The odds</h2>
+<p>Nothing random is sold in Ripwalk, but the odds are published anyway, here and in the app under
+Settings → How packs work.</p>
+<table>
+  <tr><th>Slot</th><th>Common</th><th>Uncommon</th><th>Rare</th><th>Epic</th><th>Legendary</th></tr>
+  <tr><td>Cards 1 and 2</td><td>62%</td><td>27%</td><td>9%</td><td>1.6%</td><td>0.4%</td></tr>
+  <tr><td>Card 3, standard pack</td><td>–</td><td>55%</td><td>35%</td><td>8%</td><td>2%</td></tr>
+  <tr><td>Card 3, silver pack</td><td>–</td><td>30%</td><td>54%</td><td>12.5%</td><td>3.5%</td></tr>
+  <tr><td>Card 3, gold pack</td><td>–</td><td>–</td><td>75%</td><td>20%</td><td>5%</td></tr>
+  <tr><td>Card 3, prism pack</td><td>–</td><td>–</td><td>–</td><td>80%</td><td>20%</td></tr>
+</table>
+<p>Any card has a 6% chance of being a holo (9% in a silver pack, 12% in a gold pack, 25% in a prism pack). A pack's contents are fixed when
+you rip it; closing the app cannot change them.</p>
+
+<h2>Free, and membership</h2>
+<p>Ripwalk is free: every daily pack, every album, holos, every kind of pack, pinning a card, swaps,
+streaks, the weekly chase, the monthly trail's free rewards, sharing, pack alerts and the widgets.
+<strong>Membership</strong> adds known rewards, speed and looks, never packs or better odds, and nothing
+a member gets is random:</p>
+<ul>
+  <li><strong>The trail's member lane</strong> — four seasonal edition cards a month, each at a fixed step milestone you can see in advance.</li>
+  <li><strong>A holo of your choice, every week</strong> — in any week (Monday to Sunday) in which you walk 10,000 steps, you can turn one card you own holo, and you choose which. A pick you do not use that week is gone.</li>
+  <li><strong>Your cards as wallpapers</strong> — save the picture from any card you own as a phone wallpaper. Ripwalk hands the image to the share sheet; to use it, save it, open it in Photos, tap Share and choose Use as Wallpaper.</li>
+  <li><strong>Faster pins</strong> — a pinned card is guaranteed sooner (Common 2, Uncommon 4, Rare 8, Epic 15, Legendary 30 packs, against 3, 6, 12, 22 and 45 for everyone else).</li>
+  <li><strong>Double duplicates</strong> — duplicates fill a missing card every 5 in place of every 10.</li>
+  <li><strong>Every card look</strong> — five more colours for the back of your cards.</li>
+</ul>
+<p>Membership is a yearly plan with a free first week, or a monthly plan; the prices are
+shown in the app in your own currency. Both give the same things. Restore a purchase from Settings or
+the membership screen at any time. To cancel either plan, open Settings → your name →
+Subscriptions on your iPhone.</p>
+
+<h2>Pack alerts and the widget</h2>
+<p>Steps count while Ripwalk is closed. If you turn on pack alerts, the app tells you when your steps
+have earned a pack. Apple Health passes new steps to a closed app about once an hour, and not while
+your iPhone is locked, so an alert can trail your walk; nothing is ever lost. To add the widget, touch
+and hold your Home Screen or Lock Screen, tap Edit, then Add Widget, and choose Ripwalk. It shows packs
+waiting and steps to your next one as of the last time the app read them.</p>
+
+<h2>Common questions</h2>
+<h3>My steps show as zero</h3>
+<p>Ripwalk can only see steps if you allowed it to. Open the Health app, tap your picture, then
+Apps (under Privacy), choose Ripwalk and turn on Steps. Apple Health does not tell apps when access
+is off, so Ripwalk simply sees no steps.</p>
+<h3>Do Apple Watch steps count?</h3>
+<p>Yes. Ripwalk reads the same combined step count the Health app shows.</p>
+<h3>Why can't I buy packs?</h3>
+<p>On purpose. The pack is the reward for the walk. If packs could be bought, the app would be a
+slot machine with a pedometer attached.</p>
+<h3>Is there a limit to packs in a day?</h3>
+<p>Packs keep coming every 2,000 steps up to 100,000 steps in a day. Past that, your steps still count toward the weekly diamond pack and the monthly trail.</p>
+<h3>I was away for two weeks. Did I lose my packs?</h3>
+<p>Packs wait for 7 days, counting today. Packs older than that are gone, but your cards and your
+best streak are never taken away.</p>
+<h3>Will my collection move to a new iPhone?</h3>
+<p>Your collection is stored on your iPhone and is included in iPhone backups (iCloud Backup or a
+computer backup), so it comes back when you restore a backup to a new phone. Ripwalk does not yet
+sync a collection between two devices.</p>
+<h3>How do I restore my membership?</h3>
+<p>Settings (the gear on the Walk screen) → Restore purchase. Membership is tied to your Apple Account.</p>
+
+<footer class="muted">
+  <a href="privacy.html">Privacy Policy</a> · Questions? Email <a href="mailto:akoh1788@gmail.com">akoh1788@gmail.com</a>.
+</footer>
+</body>
+</html>
