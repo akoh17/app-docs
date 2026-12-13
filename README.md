@@ -14,7 +14,7 @@ index.html            hub — links to every app
 textgrab/
   index.html          support page  → /app-docs/textgrab/
   privacy.html        privacy policy → /app-docs/textgrab/privacy.html
-timetogoal/
+timetogoal/           Goal Timer (the folder keeps the app's working name, so its links stay valid)
   index.html          support page  → /app-docs/timetogoal/
   privacy.html        privacy policy → /app-docs/timetogoal/privacy.html
 videouploader/
