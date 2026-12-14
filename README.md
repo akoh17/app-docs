@@ -17,6 +17,9 @@ textgrab/
 timetogoal/           Goal Timer (the folder keeps the app's working name, so its links stay valid)
   index.html          support page  → /app-docs/timetogoal/
   privacy.html        privacy policy → /app-docs/timetogoal/privacy.html
+pawxel/               Pawxel (pet greeting cards)
+  index.html          support page  → /app-docs/pawxel/
+  privacy.html        privacy policy → /app-docs/pawxel/privacy.html
 videouploader/
   index.html          support page  → /app-docs/videouploader/
   privacy.html        privacy policy → /app-docs/videouploader/privacy.html
